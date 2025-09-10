@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Order App</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Order makanan kamu disini!!!</h1>
+      <p>Mudah, cepat, dan nikmat</p>
+    </header>
+
+    <div class="container">
+      <h2>Menu hari ini yang bisa anda pesan</h2>
+      <form id="orderForm">
+        <!-- List menu -->
+        <section class="menu-list">
+          <!-- Makanan 1 -->
+
+          <div class="menu-item">
+            <input
+              type="checkbox"
+              name="food"
+              value="Nasi Goreng"
+              data-price="20000"
+            />
+            <img
+              src="https://tbthzgrqjrpyyjnowrwd.supabase.co/storage/v1/object/public/food-images/nasi-goreng.jpg"
+              alt="Nasi Goreng"
+            />
+            <div class="menu-info">
+              <label> Nasi Goreng </label>
+              <small>Rp20.000</small>
+              <input
+                type="number"
+                name="qty-Nasi Goreng"
+                min="1"
+                value="1"
+                placeholder="jumlah"
+              />
+            </div>
+          </div>
+
+          <!-- Makanan 2 -->
+          <div class="menu-item">
+            <input
+              type="checkbox"
+              name="food"
+              value="Mie Ayam"
+              data-price="15000"
+            />
+            <img
+              src="https://tbthzgrqjrpyyjnowrwd.supabase.co/storage/v1/object/public/food-images/mie-ayam.jpg"
+              alt="Mie Ayam"
+            />
+            <div class="menu-info">
+              <label> Mie Ayam </label>
+              <small> Rp15.000</small>
+              <input
+                type="number"
+                name="qty-Mie Ayam"
+                min="1"
+                value="1"
+                placeholder="jumlah"
+              />
+            </div>
+          </div>
+          <!-- Makanan 3 -->
+          <div class="menu-item">
+            <input
+              type="checkbox"
+              name="food"
+              value="Sate Ayam"
+              data-price="15000"
+            />
+            <img
+              src="https://tbthzgrqjrpyyjnowrwd.supabase.co/storage/v1/object/public/food-images/sate-ayam.jpg"
+              alt="Sate Ayam"
+            />
+            <div class="menu-info">
+              <label>
+                Sate Ayam</label
+              >
+              <small> Rp15.000</small>
+              <input
+                type="number"
+                name="qty-Sate Ayam"
+                min="1"
+                value="1"
+                placeholder="jumlah"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- Tanggal dan waktu pengambilan -->
+        <section>
+          <div class="time-date">
+            <div class="time-date-label">
+              <label for="date">Tanggal pengambilan/pengantaran</label>
+              <input type="date" name="date" required />
+            </div>
+            <div class="time-date-input">
+              <label for="time">Waktu pengambilan/pengantaran</label>
+              <input type="time" name="time" required />
+            </div>
+          </div>
+        </section>
+        <!-- Opsi pemesanan -->
+        <div class="send-option">
+          <h1>Silahkan bisa pilih dashboard atau WA</h1>
+          <div class="send-option-container">
+            <div class="send-option-dashboard">
+              <input type="radio" name="sendOption" value="dashboard" />
+              <label for="sendOption">Dashboard</label>
+            </div>
+            <div class="send-option-wa">
+              <input type="radio" name="sendOption" value="whatsapp" />
+              <label for="sendOption">WA</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Opsi pengiriman -->
+        <section class="shipping-option">
+          <h1>Silahkan bisa pilih diambil atau diantar:</h1>
+          <div class="shipping-option-container">
+            <div class="shipping-option-diambil">
+              <input type="radio" name="shippingOption" value="diambil" />
+              <label>Diambil</label>
+            </div>
+            <div class="shipping-option-diantar">
+              <input type="radio" name="shippingOption" value="diantar" />
+              <label>Diantar</label>
+            </div>
+          </div>
+        </section>
+
+        <!-- Jarak pengiriman -->
+        <section id="jarakContainer" style="display: none">
+          <label>
+            Jarak ke rumah (km):
+            <input type="number" id="jarak" min="1" placeholder="Contoh: 5" class="jarak"/>
+          </label>
+        </section>
+
+        <!-- Nama Pemesan -->
+        <section class="nama-pemesan">
+          <label>
+            <input
+              type="text"
+              name="name"
+              placeholder="Masukkan nama anda"
+              required
+            />
+          </label>
+        </section>
+
+        <!-- Tombol kirim -->
+        <section class="button">
+          <button type="submit">Kirim Pesanan</button>
+        </section>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
